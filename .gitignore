@@ -1,0 +1,56 @@
+# ======================
+# SYSTEM
+# ======================
+.DS_Store
+Thumbs.db
+*.log
+
+# ======================
+# ENV FILES
+# ======================
+.env
+.env.*
+auth.json
+
+# ======================
+# IDE / EDITOR
+# ======================
+.idea/
+.vscode/
+.zed/
+.fleet/
+.nova/
+
+# ======================
+# PHP / LARAVEL
+# ======================
+/vendor/
+/node_modules/
+/.phpunit.cache
+.phpunit.result.cache
+.phpactor.json
+
+# ======================
+# LARAVEL STORAGE (WAJIB)
+# ======================
+/storage/
+/public/storage
+/bootstrap/cache/
+
+# ======================
+# FRONTEND (Vite / Mix)
+# ======================
+/public/build
+/public/hot
+
+# ======================
+# DOCKER / LOCAL
+# ======================
+docker/mysql
+docker/data
+
+# ======================
+# HOMESTEAD
+# ======================
+Homestead.json
+Homestead.yaml
